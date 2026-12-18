@@ -2,7 +2,7 @@
   "name": "Bookava",
   "short_name": "Bookava",
   "description": "Your personal audiobook player.",
-  "start_url": ".",
+  "start_url": "/index.html",
   "display": "standalone",
   "theme_color": "#189388",
   "background_color": "#ffffff",
